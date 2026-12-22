@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AeroNexus — Intelligent Airport Disruption Management & Recovery</title>
+  <meta name="description" content="AI-powered airport disruption detection, weighted flight recovery recommendation engine, and multi-agent operations platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <!-- Self-contained offline-ready vendor libraries -->
+  <script src="/static/vendor/react.production.min.js"></script>
+  <script src="/static/vendor/react-dom.production.min.js"></script>
+  <script src="/static/vendor/babel.min.js"></script>
+  <script src="/static/vendor/chart.umd.min.js"></script>
+</head>
+<body>
+  <div id="root">
+    <div style="display:flex;align-items:center;justify-content:center;height:100vh;background:#071426;color:#e2e8f0;font-family:system-ui,sans-serif;">
+      <div style="text-align:center;">
+        <div style="font-size:22px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px;">Aero<span style="color:#38BDF8;">Nexus</span></div>
+        <div style="font-size:13px;color:#94a3b8;">Initializing Airport Operations Platform...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core App Modules -->
+  <script src="/static/js/icons.js"></script>
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/charts.js"></script>
+
+  <!-- React Pages (JSX compiled in-browser via bundled Babel Standalone) -->
+  <script type="text/babel" src="/static/js/pages/HomePage.js"></script>
+  <script type="text/babel" src="/static/js/pages/DashboardPage.js"></script>
+  <script type="text/babel" src="/static/js/pages/FlightsPage.js"></script>
+  <script type="text/babel" src="/static/js/pages/DisruptionsPage.js"></script>
+  <script type="text/babel" src="/static/js/pages/RecommendationsPage.js"></script>
+  <script type="text/babel" src="/static/js/pages/AgentsPage.js"></script>
+  <script type="text/babel" src="/static/js/pages/PassengerPage.js"></script>
+  <script type="text/babel" src="/static/js/pages/ReportsPage.js"></script>
+  <script type="text/babel" src="/static/js/app.js"></script>
+</body>
+</html>
