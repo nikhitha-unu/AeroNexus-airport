@@ -5,7 +5,9 @@
       headers: { "Content-Type": "application/json", ...(options.headers || {}) },
       ...options,
     };
-    const res = await fetch(path, config);
+    const API_BASE_URL = "https://aeronexus-airport.onrender.com";
+
+const res = await fetch(`${API_BASE_URL}${path}`, config);
     let data = null;
     try {
       data = await res.json();
